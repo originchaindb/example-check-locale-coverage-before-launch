@@ -1,0 +1,27 @@
+[
+  {
+    "id": "A",
+    "article": "News",
+    "language": "en"
+  },
+  {
+    "id": "B",
+    "article": "News",
+    "language": "de"
+  },
+  {
+    "id": "C",
+    "article": "News",
+    "language": "es"
+  },
+  {
+    "id": "D",
+    "article": "Help",
+    "language": "en"
+  },
+  {
+    "id": "E",
+    "article": "Help",
+    "language": "es"
+  }
+]
