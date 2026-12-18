@@ -1,6 +1,6 @@
 # Check locale coverage before launch
 
-**Digital publishing** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3909) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#check-locale-coverage-before-launch)
+**Digital publishing** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3909)
 
 **Can both pages launch in three languages?** An editor wants a clean list of missing translations. Counting every row together could hide a page that hasn't reached the minimum.
 
